@@ -1,0 +1,46 @@
+# AI Assistant Configuration
+
+# AI API Settings
+ai:
+  openai_api_key: "your-openai-api-key-here"
+  anthropic_api_key: "your-anthropic-api-key-here"
+  default_model: "gpt-4"
+  temperature: 0.7
+  max_tokens: 2000
+
+# System Access Settings
+security:
+  require_confirmation: true
+  safe_mode: true
+  allowed_directories:
+    - "C:\\Users\\Akmal\\Desktop"
+    - "C:\\Users\\Akmal\\Documents"
+  restricted_commands:
+    - "format"
+    - "del /f /q C:\\"
+    - "rd /s /q"
+
+# Data Entry Settings
+data_entry:
+  auto_save_interval: 30  # seconds
+  backup_enabled: true
+  export_formats: ["xlsx", "csv", "json"]
+
+# Web Interface
+web:
+  host: "localhost"
+  port: 8080
+  debug: false
+
+# Logging
+logging:
+  level: "INFO"
+  file: "logs/assistant.log"
+  max_size: "10MB"
+  backup_count: 5
+
+# Automation Settings
+automation:
+  screenshot_on_action: true
+  action_delay: 0.5  # seconds
+  retry_attempts: 3
